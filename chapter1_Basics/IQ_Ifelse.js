@@ -1,0 +1,11 @@
+if ("hello") console.log("string is true");
+if (11) console.log("number is true");
+if ({}) console.log("object is true");
+if ([]) console.log("array is true");
+if (true) console.log("boolean is true");
+if (false) console.log("boolean is false");
+if (0) console.log("number is false");
+if ("") console.log("string is false");
+if (null) console.log("null is false");
+if (undefined) console.log("undefined is false");
+if (NaN) console.log("NaN is false"); 
